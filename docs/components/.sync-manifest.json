@@ -1,0 +1,18 @@
+{
+  "generatedBy": "components/scripts/sync-docs.mjs",
+  "sourceRepo": "lanmingyi/jy",
+  "sourceCommit": "666cb9d1",
+  "syncedAt": "2026-12-07T10:18:45.499Z",
+  "note": "本文件及 components/**、public/simple/** 均为生成物，请勿手改。",
+  "entries": [
+    "components/ -> docs\\components\\simple-ui\\components (54 md)",
+    "index.md -> docs\\components\\simple-ui\\index.md",
+    "public/behavior-lib -> docs\\public\\behavior-lib",
+    "simple-ui\\docs\\.vitepress\\sidebar.json -> docs\\components\\simple-ui\\sidebar.json",
+    "guide/ -> docs\\components\\simple-cesium\\guide (8 md)",
+    "index.md -> docs\\components\\simple-cesium\\index.md",
+    "public/cesium -> docs\\public\\cesium",
+    "public/map -> docs\\public\\map",
+    "public/model -> docs\\public\\model"
+  ]
+}

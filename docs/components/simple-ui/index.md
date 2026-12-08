@@ -1,6 +1,6 @@
-﻿<!-- ---
-layout: home
---- -->
+﻿---
+# layout: home (disabled in aggregated site)
+---
 
 # @simple/ui
 
@@ -24,7 +24,7 @@ layout: home
 npm install @simple/ui
 ```
 
-依赖 peer：`vue ^3.4`、`ant-design-vue`、`element-plus`、`naive-ui`。
+依赖 peer：`vue ^3.4`、`ant-design-vue`、`element-plus`。
 
 ## 全局注册组件
 
@@ -43,7 +43,10 @@ app.mount('#app')
 
 ```typescript
 import { CButton, CModal } from '@simple/ui'
+import { CMonaco } from '@simple/ui/optional/monaco'
 ```
+
+BPMN、Monaco、表单设计等重型组件通过 `@simple/ui/optional/*` 子入口加载，不会进入主包。
 
 ## 基础用法
 

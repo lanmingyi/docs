@@ -1,12 +1,31 @@
 <template>
   <ClientOnly>
+    <CBpmnEditor
+      style="border: 1px solid #e4e7ed; border-radius: 4px;"
+      :role-list="roleList"
+    />
+    <!-- props-width="200px" -->
+  </ClientOnly>
+</template>
+
+<script setup lang="ts">
+import { CBpmnEditor } from '@simple/ui/optional/bpmn'
+const roleList = [
+  { id: 'admin', name: '管理员' },
+  { id: 'manager', name: '经理' },
+  { id: 'finance', name: '财务' },
+]
+</script>
+
+
+<!-- <template>
+  <ClientOnly>
     <component
       v-if="CBpmnEditor"
       :is="CBpmnEditor"
       style="border: 1px solid #e4e7ed; border-radius: 4px;"
       :role-list="roleList"
     />
-    <!-- props-width="200px" -->
   </ClientOnly>
 </template>
 
@@ -24,4 +43,5 @@ onMounted(async () => {
   const module = await import('@simple/ui')
   CBpmnEditor.value = module.CBpmnEditor
 })
-</script>
+</script> -->
+

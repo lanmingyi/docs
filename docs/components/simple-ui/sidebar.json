@@ -1,0 +1,67 @@
+[
+  {
+    "text": "业务组件",
+    "items": [
+      { "text": "Bpmn", "dir": "bpmn" },
+      { "text": "FormDesign", "dir": "form-design" },
+      { "text": "PortalDesign", "dir": "portal-design" }
+    ]
+  },
+  {
+    "text": "自定义",
+    "items": [
+      { "text": "DragItem", "dir": "dragitem" },
+      { "text": "Draggable", "dir": "draggable" },
+      { "text": "G6Graph", "dir": "g6-graph" },
+      { "text": "Gantt", "dir": "gantt" }
+    ]
+  },
+  {
+    "text": "Element Plus",
+    "items": [
+      { "text": "Attribute", "dir": "attribute" },
+      { "text": "Breadcrumb", "dir": "breadcrumb" },
+      { "text": "Button", "dir": "button" },
+      { "text": "Card", "dir": "card" },
+      { "text": "CloseBlock", "dir": "closeblock" },
+      { "text": "DataList", "dir": "datalist" },
+      { "text": "DatePicker", "dir": "datepicker" },
+      { "text": "DictionarySelect", "dir": "dictionaryselect" },
+      { "text": "Drawer", "dir": "drawer" },
+      { "text": "Dropdown", "dir": "dropdown" },
+      { "text": "DrawingBoard", "dir": "drawingboard" },
+      { "text": "Fold", "dir": "fold" },
+      { "text": "HeaderBlock", "dir": "header-block" },
+      { "text": "HeaderTable", "dir": "headertable" },
+      { "text": "Icon", "dir": "icon" },
+      { "text": "IconButton", "dir": "iconbutton" },
+      { "text": "IconImg", "dir": "iconimg" },
+      { "text": "IndividualCenter", "dir": "individualcenter" },
+      { "text": "Input", "dir": "input" },
+      { "text": "InputFilter", "dir": "inputfilter" },
+      { "text": "InputNumber", "dir": "inputnumber" },
+      { "text": "KeyVal", "dir": "keyval" },
+      { "text": "Link", "dir": "link" },
+      { "text": "Loading", "dir": "loading" },
+      { "text": "Mask", "dir": "mask" },
+      { "text": "MessageBox", "dir": "messagebox" },
+      { "text": "Modal", "dir": "modal" },
+      { "text": "Model", "dir": "model" },
+      { "text": "NavMenu", "dir": "navmenu" },
+      { "text": "Pagination", "dir": "pagination" },
+      { "text": "PickFile", "dir": "pick-file" },
+      { "text": "RadioGroup", "dir": "radiogroup" },
+      { "text": "Resizable", "dir": "resizable" },
+      { "text": "Select", "dir": "select" },
+      { "text": "Slider", "dir": "slider" },
+      { "text": "Split", "dir": "split" },
+      { "text": "Steps", "dir": "steps" },
+      { "text": "Switch", "dir": "switch" },
+      { "text": "Table", "dir": "table" },
+      { "text": "Tabs", "dir": "tabs" },
+      { "text": "TimeSelect", "dir": "timeselect" },
+      { "text": "TreeSelect", "dir": "treeselect" },
+      { "text": "Upload", "dir": "upload" }
+    ]
+  }
+]

@@ -105,7 +105,7 @@ BPMN（Business Process Model and Notation）是一套标准的业务流程建�
 
 <script setup lang="ts">
 import { ref } from 'vue'
-import { CBpmnEditor } from '@simple/ui'
+import { CBpmnEditor } from '@simple/ui/optional/bpmn'
 
 const bpmnXml = ref(`<?xml version="1.0" encoding="UTF-8"?>
 <definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL"
@@ -131,7 +131,7 @@ const bpmnXml = ref(`<?xml version="1.0" encoding="UTF-8"?>
 
 <script setup lang="ts">
 import { ref } from 'vue'
-import { CBpmnEditor } from '@simple/ui'
+import { CBpmnEditor } from '@simple/ui/optional/bpmn'
 
 const editorRef = ref<InstanceType<typeof CBpmnEditor>>()
 

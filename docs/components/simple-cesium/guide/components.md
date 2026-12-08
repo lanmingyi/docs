@@ -1,7 +1,7 @@
 # Cesium 组件
 
 ::: preview
-demo-preview=./components.vue
+demo-preview=./Components.vue
 :::
 
 ## CViewer
